@@ -1,0 +1,10 @@
+# virtual envs
+.venv/
+# conda envs or system-level caches
+__pycache__/
+*.pyc
+# local secrets
+.env
+# output artifacts you may not want to commit (optionally remove if you want snapshot)
+# output/
+.env
