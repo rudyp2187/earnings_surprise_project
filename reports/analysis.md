@@ -7,7 +7,7 @@
 - Predictions (uncalibrated): `output/final_predictions.csv` — rows: 135
 - Predictions (calibrated): `output/final_predictions_calibrated.csv` — rows: 449
 - Backtest trades: `output/bt_trades.csv` — rows: 271
-- Backtest daily PnL: `output/bt_daily.csv` — rows: 60
+- Backtest daily PnL: `output/bt_daily.csv` — rows: 59
 
 ## Quick metrics
 
