@@ -6,8 +6,8 @@
 - Model calibrated and saved: `output/final_classifier_calibrated.joblib`
 - Predictions (uncalibrated): `output/final_predictions.csv` — rows: 135
 - Predictions (calibrated): `output/final_predictions_calibrated.csv` — rows: 449
-- Backtest trades: `output/bt_trades.csv` — rows: 271
-- Backtest daily PnL: `output/bt_daily.csv` — rows: 59
+- Backtest trades: `output/bt_trades.csv` — rows: 170
+- Backtest daily PnL: `output/bt_daily.csv` — rows: 34
 
 ## Quick metrics
 
@@ -15,7 +15,7 @@
 - count: 449, mean: 0.8262, std: 0.1382, min: 0.3035, max: 0.9565
 
 ### Backtest summary
-- Backtest mean forward ret (all trades): 0.7641%
+- Backtest mean forward ret (all trades): 0.8011%
 
 ## Key files (output/)
 
