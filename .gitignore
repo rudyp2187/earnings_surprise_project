@@ -8,3 +8,8 @@ __pycache__/
 # output artifacts you may not want to commit (optionally remove if you want snapshot)
 # output/
 .env
+esproj_snapshot.zip
+esproj_snapshot.tgz
+output/*.bak
+*.tgz
+*.zip
